@@ -1,0 +1,75 @@
+body{
+    background: rgb(85,47,47);
+background: linear-gradient(90deg, rgba(85,47,47,1) 0%, rgba(179,0,255,1) 100%);
+}
+
+h1 {
+    animation-name: flicker;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-75%);
+    font-size: 150px;
+    
+}
+    @keyframes flicker {
+
+    0%,
+    6%,
+    12% {
+    text-shadow: none;
+    color: #111111;
+    }
+    
+    3%,
+    9% {
+    text-shadow: 0 0 8px rgba(250, 103, 1, 0.6);
+    color: #fa6701;
+    }
+    
+    60%,
+    100% {
+    text-shadow: 0 0 8px rgba(250, 103, 1, 0.6), 0 0 16px rgba(250, 103, 1, 0.4), 0 0 20px rgba(255, 0, 84, 0.2), 0 0 22px rgba(255, 0, 84, 0.1);
+    color: #fa6701;
+    }
+    }   
+
+
+
+    
+
+svg {
+    animation-name: fly;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-timing-function: ease;
+    width: 100px;
+    height: auto;
+     position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+
+}
+@keyframes fly {
+
+    0%
+     {
+   transform: translate(0,0);
+    }
+    
+   25%
+    {
+        transform: translate(10vw,10vh);
+    }
+    
+    60%,
+    100% {
+    text-shadow: 0 0 8px rgba(250, 103, 1, 0.6), 0 0 16px rgba(250, 103, 1, 0.4), 0 0 20px rgba(255, 0, 84, 0.2), 0 0 22px rgba(255, 0, 84, 0.1);
+    color: #fa6701;
+    }
+    }
